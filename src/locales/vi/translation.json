@@ -1,0 +1,19 @@
+{
+  "language": "Ngôn ngữ",
+  "login": "Đăng nhập",
+  "logout": "Đăng xuất",
+  "register": "Đăng ký",
+  "search": "Tìm kiếm",
+  "statistical": {
+    "pages": "Trang",
+    "photos": "Hình ảnh",
+    "videos": "Video",
+    "discussions": "Thảo luận"
+  },
+  "home": "Trang chủ",
+  "explore": "Khám phá",
+  "characters": "Nhân vật",
+  "theworld": "Thế giới",
+  "items": "Vật phẩm",
+  "other": "Khác"
+}

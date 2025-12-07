@@ -1,0 +1,19 @@
+{
+  "language": "Language",
+  "login": "Sign In",
+  "logout": "Sign Out",
+  "register": "Sign Up",
+  "search": "Search",
+  "statistical": {
+    "pages": "Pages",
+    "photos": "Photos",
+    "videos": "Videos",
+    "discussions": "Discussions"
+  },
+  "home": "Home",
+  "explore": "Explore",
+  "characters": "Characters",
+  "theworld": "The World",
+  "items": "Items",
+  "other": "Other"
+}
